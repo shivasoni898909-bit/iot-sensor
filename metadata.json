@@ -1,0 +1,8 @@
+{
+  "name": "Gov-Shield IoT Command",
+  "description": "A secure, government-grade IoT management platform featuring real-time sensor monitoring, AI-powered predictive maintenance, and military-standard security visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
